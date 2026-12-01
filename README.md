@@ -41,6 +41,7 @@ Test set: 9,727 trials, the last 15% of the recording for every digit, scored on
 | `results/` | Result summaries (JSON), figures, trained model weights, validation and test probabilities |
 | `scripts/bootstrap.sh` | Creates the environment, downloads the dataset, verifies checksums, converts it to per-trial arrays |
 | `data/README.md` | Data source, checksums and licence |
+| [LICENSE](LICENSE) | Licence of this repository |
 
 ## Reproducing
 
@@ -50,8 +51,15 @@ Test set: 9,727 trials, the last 15% of the recording for every digit, scored on
 
 The script installs the pinned packages (CPU build of PyTorch), downloads the four MindBigData archives from the source site, checks their SHA-256 sums and builds the per-trial arrays. Most scripts in `src/` have a usage line in their header. The results were produced with Python 3.13 on a 4-core Linux machine; no GPU was used. The scripts have been run on Linux only (the parallel code relies on the fork start method, the bootstrap script on `sha256sum`).
 
-## Data and licence
+## Licence
+
+Copyright (c) 2026 Jungryul Seo, Ph.D.
+
+- Code, documents, figures and model weights: **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)** (see [LICENSE](LICENSE)). You may share and adapt them for non-commercial purposes, with attribution.
+- Per-trial files derived from MindBigData (`results/phase2/probs/`, `results/extra/*.npy`, `results/test/test_proba_EP.npz`): **ODbL 1.0**, the licence of the source database.
+
+## Data
 
 - Data: **MindBigData, "The MNIST of Brain Digits"**, David Vivancos, <https://www.mindbigdata.com/opendb/>. Vivancos & Cuesta, "MindBigData 2022: A Large Dataset of Brain Signals", arXiv:2212.14746.
 - The database is made available under the [Open Database License (ODbL) 1.0](http://opendatacommons.org/licenses/odbl/1.0/); rights in individual contents are licensed under the [Database Contents License (DbCL) 1.0](http://opendatacommons.org/licenses/dbcl/1.0/).
-- The raw data is not redistributed here. The tables, figures and summary numbers in this repository were produced from that database. Files in `results/` that hold per-trial values derived from it (labels, trial order and predicted probabilities) are made available under the same ODbL 1.0 terms.
+- The raw data is not redistributed here. The tables, figures and summary numbers in this repository were produced from that database.
