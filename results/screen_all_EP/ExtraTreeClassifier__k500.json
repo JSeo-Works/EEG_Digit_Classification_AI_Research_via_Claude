@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.1108190295995785, "train_bal_acc": 1.0, "model": "ExtraTreeClassifier", "k": 500, "n_train": 44972, "subsample": false, "seconds": 0.4}

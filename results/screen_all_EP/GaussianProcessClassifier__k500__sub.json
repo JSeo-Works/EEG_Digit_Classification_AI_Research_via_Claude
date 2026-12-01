@@ -1,0 +1,1 @@
+{"status": "not_run", "model": "GaussianProcessClassifier", "k": 500, "subsample": true, "seconds": null, "note": "not run: a smaller feature set already exceeded the time or memory limit on the subsample"}

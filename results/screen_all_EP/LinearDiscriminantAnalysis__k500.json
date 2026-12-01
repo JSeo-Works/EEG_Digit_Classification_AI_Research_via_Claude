@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.18372299726741526, "train_bal_acc": 0.22395743901874893, "model": "LinearDiscriminantAnalysis", "k": 500, "n_train": 44972, "subsample": false, "seconds": 2.4}

@@ -1,0 +1,1 @@
+{"trial": 13, "cfg": {"model": "tapnet", "params": {"F1": 4, "D": 4, "F2": 16, "heads": 4, "dropout": 0.29801787743391817}, "lr": 0.0005440275164762341, "wd": 0.000542328888074951, "aug": {"shift": true, "noise": false, "chdrop": false, "scale": true}, "seed": 0}, "state": "pruned"}

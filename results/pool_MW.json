@@ -1,0 +1,50 @@
+{
+ "device": "MW",
+ "n_events": 54916,
+ "n_features": 201,
+ "group_sizes": {
+  "band": 15,
+  "specshape": 6,
+  "psd5": 9,
+  "psd2": 22,
+  "noise": 1,
+  "time": 6,
+  "hjorth": 3,
+  "nonlin": 8,
+  "erp": 8,
+  "erpfine": 27,
+  "dwt": 18,
+  "subwin": 13,
+  "ar": 6,
+  "pac": 2,
+  "ersp": 20,
+  "env": 10,
+  "region": 5,
+  "aperiodic": 2,
+  "wst": 13,
+  "ewt": 5,
+  "artifact": 2
+ },
+ "control_groups": [
+  "artifact"
+ ],
+ "train_fitted_groups": [
+  "ts",
+  "fbts"
+ ],
+ "train_label_fitted_groups": [
+  "csp",
+  "xdawn"
+ ],
+ "low_reliability_prefixes": [
+  "nonlin_dfa",
+  "nonlin_hurst",
+  "pac_"
+ ],
+ "undefined_values_set_to_zero": 0,
+ "groups_with_undefined_values": [],
+ "notes": [
+  "single channel: tangent space, CSP and xDAWN skipped"
+ ],
+ "seconds": 738
+}

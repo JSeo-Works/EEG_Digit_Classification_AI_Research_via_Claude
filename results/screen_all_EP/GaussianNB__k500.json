@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.1569093484466816, "train_bal_acc": 0.16655789696158413, "model": "GaussianNB", "k": 500, "n_train": 44972, "subsample": false, "seconds": 0.4}

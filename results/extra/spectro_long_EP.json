@@ -1,0 +1,26 @@
+{
+ "note": "Validation region only. Final epoch (100), mean of seeds 1 and 2.",
+ "knn_1nn": {
+  "row_clean": 0.09762559774177487,
+  "row_random": 0.31932583155834054
+ },
+ "row_clean": {
+  "train_acc": 0.597,
+  "eval_bal_acc": 0.10123137815661612,
+  "eval_bal_acc_by_seed": [
+   0.09965748078765127,
+   0.10280527552558097
+  ],
+  "train_loss": 1.327129499231066
+ },
+ "row_random": {
+  "train_acc": 0.5783,
+  "eval_bal_acc": 0.12060693906124903,
+  "eval_bal_acc_by_seed": [
+   0.1197485900513314,
+   0.12146528807116666
+  ],
+  "train_loss": 1.3526881709098815
+ },
+ "gap_pt": 1.94
+}

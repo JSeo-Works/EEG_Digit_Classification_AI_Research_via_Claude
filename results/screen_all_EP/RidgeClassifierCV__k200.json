@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.18003912755058862, "train_bal_acc": 0.19564046425793233, "model": "RidgeClassifierCV", "k": 200, "n_train": 44972, "subsample": false, "seconds": 0.9}

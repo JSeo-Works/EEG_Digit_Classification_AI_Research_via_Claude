@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.15654716547467637, "train_bal_acc": 0.1607223412938062, "model": "NearestCentroid", "k": 200, "n_train": 44972, "subsample": false, "seconds": 0.3}

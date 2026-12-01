@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.1362444084180002, "train_bal_acc": 0.5551930977551427, "model": "MLPClassifier", "k": 500, "n_train": 44972, "subsample": false, "seconds": 73.4}

@@ -1,0 +1,809 @@
+{
+ "device": "MU",
+ "split": {
+  "fractions": {
+   "train": 0.7,
+   "val": 0.15,
+   "test": 0.15
+  },
+  "buffer_trials": 100,
+  "n": {
+   "train": 20181,
+   "val": 3777,
+   "test": 4386
+  },
+  "dropped_for_buffer": {
+   "train": 290,
+   "val": 611,
+   "test": 0
+  },
+  "per_digit": {
+   "train": [
+    2025,
+    1950,
+    2031,
+    1979,
+    1911,
+    2067,
+    2071,
+    2054,
+    2071,
+    2022
+   ],
+   "val": [
+    396,
+    335,
+    425,
+    343,
+    335,
+    382,
+    397,
+    397,
+    392,
+    375
+   ],
+   "test": [
+    436,
+    427,
+    437,
+    434,
+    424,
+    444,
+    455,
+    443,
+    447,
+    439
+   ]
+  },
+  "order_range": {
+   "train": [
+    0,
+    20180
+   ],
+   "val": [
+    20280,
+    24247
+   ],
+   "test": [
+    24347,
+    29244
+   ]
+  },
+  "gap_train_to_val": 100,
+  "gap_val_to_test": 100
+ },
+ "n_val": 3777,
+ "note": "Validation set only. The test set was not used.",
+ "significance_threshold_p05": 0.10802925071569511,
+ "significance_threshold_p05_three_candidates": 0.11038792050529092,
+ "selection": {
+  "n_pool": 1315,
+  "n_after_duplicate_removal": 1140,
+  "n_passing_fdr_q05": 0,
+  "eta_squared_top": 0.0014803161133290675,
+  "by_group": {
+   "band": {
+    "extracted": 60,
+    "after_duplicate_removal": 60,
+    "passing_fdr": 0
+   },
+   "specshape": {
+    "extracted": 24,
+    "after_duplicate_removal": 24,
+    "passing_fdr": 0
+   },
+   "psd5": {
+    "extracted": 36,
+    "after_duplicate_removal": 32,
+    "passing_fdr": 0
+   },
+   "psd2": {
+    "extracted": 88,
+    "after_duplicate_removal": 84,
+    "passing_fdr": 0
+   },
+   "noise": {
+    "extracted": 4,
+    "after_duplicate_removal": 4,
+    "passing_fdr": 0
+   },
+   "asym": {
+    "extracted": 144,
+    "after_duplicate_removal": 141,
+    "passing_fdr": 0
+   },
+   "time": {
+    "extracted": 24,
+    "after_duplicate_removal": 24,
+    "passing_fdr": 0
+   },
+   "hjorth": {
+    "extracted": 12,
+    "after_duplicate_removal": 8,
+    "passing_fdr": 0
+   },
+   "nonlin": {
+    "extracted": 32,
+    "after_duplicate_removal": 32,
+    "passing_fdr": 0
+   },
+   "erp": {
+    "extracted": 32,
+    "after_duplicate_removal": 32,
+    "passing_fdr": 0
+   },
+   "erpfine": {
+    "extracted": 124,
+    "after_duplicate_removal": 116,
+    "passing_fdr": 0
+   },
+   "dwt": {
+    "extracted": 72,
+    "after_duplicate_removal": 71,
+    "passing_fdr": 0
+   },
+   "corr": {
+    "extracted": 6,
+    "after_duplicate_removal": 6,
+    "passing_fdr": 0
+   },
+   "subwin": {
+    "extracted": 52,
+    "after_duplicate_removal": 51,
+    "passing_fdr": 0
+   },
+   "conn": {
+    "extracted": 60,
+    "after_duplicate_removal": 60,
+    "passing_fdr": 0
+   },
+   "ar": {
+    "extracted": 24,
+    "after_duplicate_removal": 24,
+    "passing_fdr": 0
+   },
+   "pac": {
+    "extracted": 8,
+    "after_duplicate_removal": 8,
+    "passing_fdr": 0
+   },
+   "ersp": {
+    "extracted": 80,
+    "after_duplicate_removal": 80,
+    "passing_fdr": 0
+   },
+   "env": {
+    "extracted": 40,
+    "after_duplicate_removal": 40,
+    "passing_fdr": 0
+   },
+   "region": {
+    "extracted": 20,
+    "after_duplicate_removal": 20,
+    "passing_fdr": 0
+   },
+   "aperiodic": {
+    "extracted": 8,
+    "after_duplicate_removal": 8,
+    "passing_fdr": 0
+   },
+   "gfp": {
+    "extracted": 3,
+    "after_duplicate_removal": 3,
+    "passing_fdr": 0
+   },
+   "wst": {
+    "extracted": 52,
+    "after_duplicate_removal": 45,
+    "passing_fdr": 0
+   },
+   "ewt": {
+    "extracted": 20,
+    "after_duplicate_removal": 20,
+    "passing_fdr": 0
+   },
+   "ts": {
+    "extracted": 10,
+    "after_duplicate_removal": 10,
+    "passing_fdr": 0
+   },
+   "fbts": {
+    "extracted": 50,
+    "after_duplicate_removal": 49,
+    "passing_fdr": 0
+   },
+   "csp": {
+    "extracted": 20,
+    "after_duplicate_removal": 16,
+    "passing_fdr": 0
+   },
+   "xdawn": {
+    "extracted": 210,
+    "after_duplicate_removal": 72,
+    "passing_fdr": 0
+   }
+  },
+  "top_30": [
+   {
+    "feature": "asym_psd2_dasm_6-8hz_TP9-TP10",
+    "F": 3.3226359205987235,
+    "eta2": 0.0014803161133290675
+   },
+   {
+    "feature": "asym_band_rasm_theta_TP9-TP10",
+    "F": 3.0503663049753773,
+    "eta2": 0.001359178167825495
+   },
+   {
+    "feature": "asym_psd5_dasm_5-10hz_TP9-TP10",
+    "F": 3.018194478568805,
+    "eta2": 0.001344862366842937
+   },
+   {
+    "feature": "asym_band_dasm_theta_TP9-TP10",
+    "F": 2.987920274193697,
+    "eta2": 0.0013313905937836965
+   },
+   {
+    "feature": "xdawn_122",
+    "F": 2.9246831726769664,
+    "eta2": 0.0013032494288346575
+   },
+   {
+    "feature": "xdawn_127",
+    "F": 2.8650233410786767,
+    "eta2": 0.0012766987320760388
+   },
+   {
+    "feature": "asym_psd5_rasm_30-35hz_FP1-FP2",
+    "F": 2.8417922623438128,
+    "eta2": 0.0012663597134489667
+   },
+   {
+    "feature": "asym_psd2_rasm_20-22hz_TP9-TP10",
+    "F": 2.8305166662728656,
+    "eta2": 0.0012613414191303064
+   },
+   {
+    "feature": "asym_psd5_dasm_20-25hz_TP9-TP10",
+    "F": 2.741621013422146,
+    "eta2": 0.00122177593087637
+   },
+   {
+    "feature": "xdawn_123",
+    "F": 2.6770849464389013,
+    "eta2": 0.0011930503912926606
+   },
+   {
+    "feature": "asym_psd2_dasm_10-12hz_TP9-TP10",
+    "F": 2.5962119130708747,
+    "eta2": 0.0011570507994651468
+   },
+   {
+    "feature": "asym_psd5_dasm_15-20hz_FP1-FP2",
+    "F": 2.5835621694987045,
+    "eta2": 0.0011514196939282288
+   },
+   {
+    "feature": "xdawn_124",
+    "F": 2.567056971991759,
+    "eta2": 0.001144072215602009
+   },
+   {
+    "feature": "asym_psd2_rasm_22-24hz_TP9-TP10",
+    "F": 2.561452177600544,
+    "eta2": 0.0011415771523900105
+   },
+   {
+    "feature": "asym_band_dasm_alpha_TP9-TP10",
+    "F": 2.5319244062724726,
+    "eta2": 0.0011284321903435757
+   },
+   {
+    "feature": "erpfine_1591ms_TP10",
+    "F": 2.486478247392259,
+    "eta2": 0.0011082001183450561
+   },
+   {
+    "feature": "asym_psd2_rasm_26-28hz_FP1-FP2",
+    "F": 2.468944805986841,
+    "eta2": 0.0011003942263840983
+   },
+   {
+    "feature": "asym_psd2_dasm_4-6hz_TP9-TP10",
+    "F": 2.4623739370017512,
+    "eta2": 0.001097468842642537
+   },
+   {
+    "feature": "erp_1500-2000ms_TP10",
+    "F": 2.428256836802984,
+    "eta2": 0.0010822794635202634
+   },
+   {
+    "feature": "asym_psd5_rasm_25-30hz_FP1-FP2",
+    "F": 2.380477097388251,
+    "eta2": 0.0010610065222822868
+   },
+   {
+    "feature": "asym_psd2_dasm_22-24hz_TP9-TP10",
+    "F": 2.305475608878,
+    "eta2": 0.0010276118325201812
+   },
+   {
+    "feature": "asym_psd5_dasm_10-15hz_TP9-TP10",
+    "F": 2.2942982162792602,
+    "eta2": 0.001022634866014195
+   },
+   {
+    "feature": "subwin_powstd_alpha_TP10",
+    "F": 2.2880202844127724,
+    "eta2": 0.0010198394645421396
+   },
+   {
+    "feature": "asym_band_rasm_alpha_TP9-TP10",
+    "F": 2.276627868777842,
+    "eta2": 0.0010147666751358034
+   },
+   {
+    "feature": "erpfine_1209ms_TP10",
+    "F": 2.275015693505552,
+    "eta2": 0.0010140488051677324
+   },
+   {
+    "feature": "asym_psd5_dasm_20-25hz_FP1-FP2",
+    "F": 2.273158902789282,
+    "eta2": 0.0010132220114709555
+   },
+   {
+    "feature": "asym_psd2_dasm_18-20hz_FP1-FP2",
+    "F": 2.267364258668983,
+    "eta2": 0.0010106417575245095
+   },
+   {
+    "feature": "asym_psd2_rasm_18-20hz_FP1-FP2",
+    "F": 2.2166383876326003,
+    "eta2": 0.0009880538429427183
+   },
+   {
+    "feature": "asym_psd5_dasm_30-35hz_FP1-FP2",
+    "F": 2.1938110748693127,
+    "eta2": 0.0009778886494116405
+   },
+   {
+    "feature": "ersp_alpha_q4_TP9",
+    "F": 2.175166482446416,
+    "eta2": 0.0009695859027911014
+   }
+  ]
+ },
+ "without_fdr": {
+  "lda_top50_by_F_val_bal_acc": 0.11314744742507263,
+  "lda_all_features_val_bal_acc": 0.10494576545562444,
+  "n_all_features": 1140
+ },
+ "group_map": {
+  "band": {
+   "n_features": 60,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "specshape": {
+   "n_features": 24,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "psd5": {
+   "n_features": 36,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "psd2": {
+   "n_features": 88,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "noise": {
+   "n_features": 4,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "asym": {
+   "n_features": 144,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "time": {
+   "n_features": 24,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "hjorth": {
+   "n_features": 12,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "nonlin": {
+   "n_features": 32,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "erp": {
+   "n_features": 32,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "erpfine": {
+   "n_features": 124,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "dwt": {
+   "n_features": 72,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "corr": {
+   "n_features": 6,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "subwin": {
+   "n_features": 52,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "conn": {
+   "n_features": 60,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "ar": {
+   "n_features": 24,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "pac": {
+   "n_features": 8,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "ersp": {
+   "n_features": 80,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "env": {
+   "n_features": 40,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "region": {
+   "n_features": 20,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "aperiodic": {
+   "n_features": 8,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "gfp": {
+   "n_features": 3,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "wst": {
+   "n_features": 52,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "ewt": {
+   "n_features": 20,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "artifact": {
+   "n_features": 8,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "ts": {
+   "n_features": 10,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "fbts": {
+   "n_features": 50,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "csp": {
+   "n_features": 20,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  },
+  "xdawn": {
+   "n_features": 210,
+   "n_passing_fdr": 0,
+   "n_used": 0,
+   "lda_val_bal_acc": null
+  }
+ },
+ "k_sweep": [],
+ "forward_selection": [],
+ "curves": {
+  "frequency": {
+   "labels": [
+    "0-2hz",
+    "2-4hz",
+    "4-6hz",
+    "6-8hz",
+    "8-10hz",
+    "10-12hz",
+    "12-14hz",
+    "14-16hz",
+    "16-18hz",
+    "18-20hz",
+    "20-22hz",
+    "22-24hz",
+    "24-26hz",
+    "26-28hz",
+    "28-30hz",
+    "30-32hz",
+    "32-34hz",
+    "34-36hz",
+    "36-38hz",
+    "38-40hz",
+    "40-42hz",
+    "42-44hz"
+   ],
+   "threshold_max_stat_p05": 0.11355981783625962,
+   "permutations": 200,
+   "series": {
+    "All channels": [
+     0.10423129733440657,
+     0.1026632774895091,
+     0.1053117509636778,
+     0.10112366747158637,
+     0.11229788411599491,
+     0.10350065106854507,
+     0.10465419285762464,
+     0.09454754864542833,
+     0.09413708229659891,
+     0.1001140104689849,
+     0.10156184544352305,
+     0.10658275865704551,
+     0.10360440422255388,
+     0.09886157409681441,
+     0.0978514520293437,
+     0.10290974779658206,
+     0.111672067567957,
+     0.09046595585751596,
+     0.0982589344582082,
+     0.10741669086969594,
+     0.10410916231520122,
+     0.099454938425429
+    ],
+    "Temporal": [
+     0.10128978572583502,
+     0.09739578262478207,
+     0.10372719709671663,
+     0.10472245569778901,
+     0.10517380507173094,
+     0.10049319854305923,
+     0.10113473381296414,
+     0.09819348597190432,
+     0.1024729995217097,
+     0.0969580859814352,
+     0.09892029766147192,
+     0.1092349938548487,
+     0.10101157244044175,
+     0.09553946949920565,
+     0.09878050290632032,
+     0.10380833762174883,
+     0.10419621976159343,
+     0.09671321093090987,
+     0.09814639887900226,
+     0.09781138547022064,
+     0.10285504335908206,
+     0.09757302336710068
+    ],
+    "Frontal": [
+     0.0972610359566716,
+     0.10317868103629017,
+     0.09954909788357826,
+     0.10344286178361894,
+     0.10054215170958831,
+     0.09497921597845015,
+     0.10581891564094473,
+     0.10015927434711076,
+     0.1022242303204638,
+     0.09842301896822664,
+     0.09870783972127366,
+     0.10376428290387199,
+     0.10320519335168887,
+     0.10302271808610217,
+     0.10118460176443647,
+     0.10482489544212736,
+     0.10237793249627385,
+     0.09693940510331298,
+     0.10334658135611056,
+     0.10592049136111643,
+     0.10558943494313863,
+     0.09782530742868052
+    ]
+   }
+  },
+  "time": {
+   "labels": [
+    "0ms",
+    "64ms",
+    "127ms",
+    "191ms",
+    "255ms",
+    "318ms",
+    "382ms",
+    "445ms",
+    "509ms",
+    "573ms",
+    "636ms",
+    "700ms",
+    "764ms",
+    "827ms",
+    "891ms",
+    "955ms",
+    "1018ms",
+    "1082ms",
+    "1145ms",
+    "1209ms",
+    "1273ms",
+    "1336ms",
+    "1400ms",
+    "1464ms",
+    "1527ms",
+    "1591ms",
+    "1655ms",
+    "1718ms",
+    "1782ms",
+    "1845ms",
+    "1909ms"
+   ],
+   "threshold_max_stat_p05": 0.11431587003525198,
+   "permutations": 200,
+   "series": {
+    "All channels": [
+     0.10854433012372577,
+     0.10191167435036481,
+     0.10635912982955746,
+     0.10705592448216075,
+     0.10410603260097617,
+     0.09962684380121974,
+     0.102005573841304,
+     0.10249940613821133,
+     0.10447371664006744,
+     0.10649057869878349,
+     0.11191077402246692,
+     0.10919367640854467,
+     0.10087347909323416,
+     0.1093190083891428,
+     0.10098846536921402,
+     0.10399158286642027,
+     0.1070101968577103,
+     0.10171726525610436,
+     0.11059334808284713,
+     0.09986443312779882,
+     0.09688041619179054,
+     0.09645720111123464,
+     0.09547037940881556,
+     0.0994732918551107,
+     0.10500386897536507,
+     0.09080936674065083,
+     0.09884637520929142,
+     0.1045795639066012,
+     0.09674691725498122,
+     0.10510240853685889,
+     0.0976340011483125
+    ],
+    "Temporal": [
+     0.09832729067871318,
+     0.09569631773476399,
+     0.1020536974704684,
+     0.10282189672893964,
+     0.09761951125508332,
+     0.09816007195788493,
+     0.09928866421866048,
+     0.09828173644859413,
+     0.1006691546383495,
+     0.10841976055765708,
+     0.09180773086482323,
+     0.10274421054586394,
+     0.10753309517563867,
+     0.10518094155461914,
+     0.09828043368480895,
+     0.10357187715869835,
+     0.09967970974183298,
+     0.09624490664149735,
+     0.10441018245324163,
+     0.1033934276309862,
+     0.10095780052654746,
+     0.10155028862930562,
+     0.10006885565545927,
+     0.09872899538870582,
+     0.10778516521648093,
+     0.1021654293491159,
+     0.10273467162049907,
+     0.1043198648549156,
+     0.10277966539684606,
+     0.10245706311934624,
+     0.10421294039659464
+    ],
+    "Frontal": [
+     0.10740178163316172,
+     0.10748256106672072,
+     0.10937529867112772,
+     0.112873276097517,
+     0.10423430026546801,
+     0.09806280155873383,
+     0.10389118367095602,
+     0.1060090968350889,
+     0.10880876255887402,
+     0.11215471358808693,
+     0.11324272059533622,
+     0.11173009628806094,
+     0.10758766940389472,
+     0.10810803661553185,
+     0.10275015791854876,
+     0.09871687321248893,
+     0.10277067565131193,
+     0.09695038615287943,
+     0.1040206217267394,
+     0.09860329555220085,
+     0.10138859181994042,
+     0.0993927157121941,
+     0.09828738170621354,
+     0.10121848436587991,
+     0.10579629782043246,
+     0.09916463245862486,
+     0.09798469727856741,
+     0.10569826671222646,
+     0.09890250669524543,
+     0.1005676952234454,
+     0.09747296660510579
+    ]
+   }
+  }
+ },
+ "artifact_only": {
+  "n_passing_fdr": 0,
+  "lda_val_bal_acc": null
+ },
+ "seconds": 228
+}

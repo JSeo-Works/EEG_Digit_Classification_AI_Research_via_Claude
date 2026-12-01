@@ -1,0 +1,1068 @@
+{
+ "device": "EP",
+ "ks": [
+  50,
+  200,
+  500
+ ],
+ "time_limit_seconds": 1800,
+ "subsample_size": 10000,
+ "not_run": {
+  "CategoricalNB": "needs categorical inputs",
+  "SelfTrainingClassifier": "semi-supervised wrapper that needs a base estimator",
+  "ClassifierChain": "wrapper that needs a base estimator",
+  "FixedThresholdClassifier": "wrapper that needs a base estimator",
+  "MultiOutputClassifier": "wrapper that needs a base estimator",
+  "OneVsOneClassifier": "wrapper that needs a base estimator",
+  "OneVsRestClassifier": "wrapper that needs a base estimator",
+  "OutputCodeClassifier": "wrapper that needs a base estimator",
+  "StackingClassifier": "wrapper that needs a base estimator",
+  "TunedThresholdClassifierCV": "wrapper that needs a base estimator",
+  "VotingClassifier": "wrapper that needs a base estimator"
+ },
+ "runs": [
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15024009878479644,
+   "train_bal_acc": 0.15566141731162889,
+   "model": "AdaBoostClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 69.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1469426032529752,
+   "train_bal_acc": 0.15334241732336357,
+   "model": "AdaBoostClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 33.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15024009878479644,
+   "train_bal_acc": 0.15566141731162889,
+   "model": "AdaBoostClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 165.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.12420058905812839,
+   "train_bal_acc": 0.9930723953713709,
+   "model": "BaggingClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 102.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.11611108862701255,
+   "train_bal_acc": 0.9956154267953823,
+   "model": "BaggingClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 44.5
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.12360279692623237,
+   "train_bal_acc": 0.9941471886538652,
+   "model": "BaggingClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 271.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1544990612095619,
+   "train_bal_acc": 0.15693633767523746,
+   "model": "BernoulliNB",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14856856429616164,
+   "train_bal_acc": 0.14961411950904274,
+   "model": "BernoulliNB",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1585006658971852,
+   "train_bal_acc": 0.16461127537810633,
+   "model": "BernoulliNB",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.18039127955824186,
+   "train_bal_acc": 0.19459891882590435,
+   "model": "CalibratedClassifierCV",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 535.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.16239320757080342,
+   "train_bal_acc": 0.16745857748624535,
+   "model": "CalibratedClassifierCV",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 53.9
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.16258760545732562,
+   "train_bal_acc": 0.28270740978087894,
+   "model": "CalibratedClassifierCV",
+   "k": 500,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 452.9
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15205190320867024,
+   "train_bal_acc": 0.15433975061082386,
+   "model": "ComplementNB",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14361485070425775,
+   "train_bal_acc": 0.14389408097493442,
+   "model": "ComplementNB",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1642870866689508,
+   "train_bal_acc": 0.16388771228076876,
+   "model": "ComplementNB",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.10392376781617511,
+   "train_bal_acc": 1.0,
+   "model": "DecisionTreeClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 17.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.10710117597762181,
+   "train_bal_acc": 1.0,
+   "model": "DecisionTreeClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 6.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.11080346498994345,
+   "train_bal_acc": 1.0,
+   "model": "DecisionTreeClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 42.4
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 0.1,
+   "model": "DummyClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 0.1,
+   "model": "DummyClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 0.1,
+   "model": "DummyClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.11041719473501384,
+   "train_bal_acc": 1.0,
+   "model": "ExtraTreeClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1069029542615713,
+   "train_bal_acc": 1.0,
+   "model": "ExtraTreeClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1108190295995785,
+   "train_bal_acc": 1.0,
+   "model": "ExtraTreeClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.4
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14190178404661033,
+   "train_bal_acc": 1.0,
+   "model": "ExtraTreesClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 22.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.13686125600088,
+   "train_bal_acc": 1.0,
+   "model": "ExtraTreesClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 17.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.13236338386307012,
+   "train_bal_acc": 1.0,
+   "model": "ExtraTreesClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 35.9
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1564375921317775,
+   "train_bal_acc": 0.15756807380857102,
+   "model": "GaussianNB",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14989364072988207,
+   "train_bal_acc": 0.1525438219837297,
+   "model": "GaussianNB",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1569093484466816,
+   "train_bal_acc": 0.16655789696158413,
+   "model": "GaussianNB",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.4
+  },
+  {
+   "status": "crashed",
+   "model": "GaussianProcessClassifier",
+   "k": 200,
+   "subsample": true,
+   "note": "process killed by the kernel for lack of memory (about 9 GB on the 10,000-trial subsample)"
+  },
+  {
+   "status": "not_run",
+   "model": "GaussianProcessClassifier",
+   "k": 500,
+   "subsample": true,
+   "seconds": null,
+   "note": "not run: a smaller feature set already exceeded the time or memory limit on the subsample"
+  },
+  {
+   "status": "crashed",
+   "model": "GaussianProcessClassifier",
+   "k": 50,
+   "subsample": true,
+   "note": "process killed by the kernel for lack of memory (about 9 GB on the 10,000-trial subsample)"
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14625793459146336,
+   "train_bal_acc": 0.6576560681648289,
+   "model": "GradientBoostingClassifier",
+   "k": 200,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 720.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15646333280946723,
+   "train_bal_acc": 0.2828830855383057,
+   "model": "GradientBoostingClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 1044.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14179089635591813,
+   "train_bal_acc": 0.73693920765756,
+   "model": "GradientBoostingClassifier",
+   "k": 500,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 1522.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15224142171897287,
+   "train_bal_acc": 0.5185462003147601,
+   "model": "HistGradientBoostingClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 19.9
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1471310635940229,
+   "train_bal_acc": 0.4101458402285328,
+   "model": "HistGradientBoostingClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 11.7
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1617083706260493,
+   "train_bal_acc": 0.6706837794327156,
+   "model": "HistGradientBoostingClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 74.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.11559693674198754,
+   "train_bal_acc": 0.3658328392727671,
+   "model": "KNeighborsClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 8.5
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1143583330260246,
+   "train_bal_acc": 0.36285840012677245,
+   "model": "KNeighborsClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 6.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.11551988998599216,
+   "train_bal_acc": 0.37630261280241645,
+   "model": "KNeighborsClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 17.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15773279350678135,
+   "train_bal_acc": 0.8074344164434322,
+   "model": "LGBMClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 45.9
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14683713846157667,
+   "train_bal_acc": 0.6944072484151739,
+   "model": "LGBMClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 12.7
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1575696505730281,
+   "train_bal_acc": 0.8760561886891509,
+   "model": "LGBMClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 128.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 1.0,
+   "model": "LabelPropagation",
+   "k": 200,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 6.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 1.0,
+   "model": "LabelPropagation",
+   "k": 500,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 8.4
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 1.0,
+   "model": "LabelPropagation",
+   "k": 50,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 10.7
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 1.0,
+   "model": "LabelSpreading",
+   "k": 200,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 7.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 1.0,
+   "model": "LabelSpreading",
+   "k": 500,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 9.5
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 1.0,
+   "model": "LabelSpreading",
+   "k": 50,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 16.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1801393457298793,
+   "train_bal_acc": 0.19513594413281554,
+   "model": "LinearDiscriminantAnalysis",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.9
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.16287498988962293,
+   "train_bal_acc": 0.16523249500800707,
+   "model": "LinearDiscriminantAnalysis",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.18372299726741526,
+   "train_bal_acc": 0.22395743901874893,
+   "model": "LinearDiscriminantAnalysis",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 2.4
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.18018842832373064,
+   "train_bal_acc": 0.19549734738639907,
+   "model": "LinearSVC",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 141.5
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.16372358014644472,
+   "train_bal_acc": 0.16673391798850978,
+   "model": "LinearSVC",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 20.8
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.18650347126446848,
+   "train_bal_acc": 0.22113593748536572,
+   "model": "LinearSVC",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 904.7
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.18018321163183373,
+   "train_bal_acc": 0.19538692978694466,
+   "model": "LogisticRegressionCV",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 45.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.16393280738167965,
+   "train_bal_acc": 0.16265867145498555,
+   "model": "LogisticRegressionCV",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 22.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.18366612391338946,
+   "train_bal_acc": 0.21498737442621585,
+   "model": "LogisticRegressionCV",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 174.4
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1805229102730124,
+   "train_bal_acc": 0.19444437031428746,
+   "model": "LogisticRegression",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 3.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1607694655952098,
+   "train_bal_acc": 0.1670496364121172,
+   "model": "LogisticRegression",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 2.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1831317491592017,
+   "train_bal_acc": 0.2265224751135443,
+   "model": "LogisticRegression",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 15.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14087334342215346,
+   "train_bal_acc": 0.3385391851302497,
+   "model": "MLPClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 60.9
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14503208888918387,
+   "train_bal_acc": 0.2177447878156155,
+   "model": "MLPClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 66.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1362444084180002,
+   "train_bal_acc": 0.5551930977551427,
+   "model": "MLPClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 73.4
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15898556372618192,
+   "train_bal_acc": 0.15762930562315203,
+   "model": "MultinomialNB",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14655092851814494,
+   "train_bal_acc": 0.14369711165691973,
+   "model": "MultinomialNB",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.16234384700029683,
+   "train_bal_acc": 0.1691420808753573,
+   "model": "MultinomialNB",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15654716547467637,
+   "train_bal_acc": 0.1607223412938062,
+   "model": "NearestCentroid",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14605186950378046,
+   "train_bal_acc": 0.14945064272797132,
+   "model": "NearestCentroid",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15858827461712546,
+   "train_bal_acc": 0.16003485896539393,
+   "model": "NearestCentroid",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.4
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.152915945708357,
+   "train_bal_acc": 0.9244455576278632,
+   "model": "NuSVC",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 1219.9
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.13173647990400217,
+   "train_bal_acc": 0.8071584606636162,
+   "model": "NuSVC",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 864.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1601705913267712,
+   "train_bal_acc": 0.9855931000444036,
+   "model": "NuSVC",
+   "k": 500,
+   "n_train": 10000,
+   "subsample": true,
+   "seconds": 92.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.11555808682513333,
+   "train_bal_acc": 0.11818011775689634,
+   "model": "PassiveAggressiveClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 3.8
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.10799450547981897,
+   "train_bal_acc": 0.10877243811731234,
+   "model": "PassiveAggressiveClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 1.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.11858714186809811,
+   "train_bal_acc": 0.12533591492234336,
+   "model": "PassiveAggressiveClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 7.4
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.12575025309651794,
+   "train_bal_acc": 0.12923294638845012,
+   "model": "Perceptron",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 2.7
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.10480183115835776,
+   "train_bal_acc": 0.11243473028619395,
+   "model": "Perceptron",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.7
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1225754312517087,
+   "train_bal_acc": 0.1323378647414007,
+   "model": "Perceptron",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 4.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.12581187625436727,
+   "train_bal_acc": 0.48105365713625475,
+   "model": "QuadraticDiscriminantAnalysis",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 1.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1302825039729296,
+   "train_bal_acc": 0.1843115518620875,
+   "model": "QuadraticDiscriminantAnalysis",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.11805638881693503,
+   "train_bal_acc": 0.95492261301821,
+   "model": "QuadraticDiscriminantAnalysis",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 5.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 1.0,
+   "model": "RadiusNeighborsClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 8.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 1.0,
+   "model": "RadiusNeighborsClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 2.8
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1,
+   "train_bal_acc": 1.0,
+   "model": "RadiusNeighborsClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 17.6
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14177242107074253,
+   "train_bal_acc": 1.0,
+   "model": "RandomForestClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 70.7
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.13605675826898206,
+   "train_bal_acc": 1.0,
+   "model": "RandomForestClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 39.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.14008429444889595,
+   "train_bal_acc": 1.0,
+   "model": "RandomForestClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 109.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.18003912755058862,
+   "train_bal_acc": 0.19564046425793233,
+   "model": "RidgeClassifierCV",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.9
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.16325883366250318,
+   "train_bal_acc": 0.16612479965240784,
+   "model": "RidgeClassifierCV",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.18616492515637492,
+   "train_bal_acc": 0.22416828401101752,
+   "model": "RidgeClassifierCV",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 3.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.18024539505654572,
+   "train_bal_acc": 0.19527789591356254,
+   "model": "RidgeClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.16336667568054195,
+   "train_bal_acc": 0.1659106668900952,
+   "model": "RidgeClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1863741276484711,
+   "train_bal_acc": 0.22113640561080178,
+   "model": "RidgeClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 0.5
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.11942586423060268,
+   "train_bal_acc": 0.13153752756389214,
+   "model": "SGDClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 19.3
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.10917283614687438,
+   "train_bal_acc": 0.11761666978880073,
+   "model": "SGDClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 3.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.12274400839332962,
+   "train_bal_acc": 0.1470931544161343,
+   "model": "SGDClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 63.2
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.16796928554223745,
+   "train_bal_acc": 0.43841936701783507,
+   "model": "SVC",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 683.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15746085561534864,
+   "train_bal_acc": 0.28871273563423594,
+   "model": "SVC",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 346.0
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.17738769143827188,
+   "train_bal_acc": 0.5271088094657485,
+   "model": "SVC",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 1236.5
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15390193030399651,
+   "train_bal_acc": 0.9505065165144414,
+   "model": "XGBClassifier",
+   "k": 200,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 80.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.1432627555252724,
+   "train_bal_acc": 0.8401472354799425,
+   "model": "XGBClassifier",
+   "k": 50,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 22.1
+  },
+  {
+   "status": "ok",
+   "val_bal_acc": 0.15058480415363712,
+   "train_bal_acc": 0.9812303520843464,
+   "model": "XGBClassifier",
+   "k": 500,
+   "n_train": 44972,
+   "subsample": false,
+   "seconds": 226.3
+  }
+ ],
+ "note": "Validation set only. The test set was not used."
+}

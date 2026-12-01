@@ -1,0 +1,327 @@
+{
+ "model": "tcnet",
+ "n_trials": 34,
+ "n_distinct": 30,
+ "duplicates": [
+  4,
+  5,
+  6,
+  7
+ ],
+ "states": {
+  "RUNNING": 0,
+  "COMPLETE": 21,
+  "PRUNED": 13,
+  "FAIL": 0,
+  "WAITING": 0
+ },
+ "ranked": [
+  {
+   "trial": 19,
+   "val_bal_acc": 0.20599672825824347,
+   "params": {
+    "lr": 0.005504338156101805,
+    "wd": 0.07657423572423734,
+    "dropout": 0.16586608412569784,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 16,
+    "D": 4,
+    "k1": 16,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 29,
+   "val_bal_acc": 0.20354174351765794,
+   "params": {
+    "lr": 0.00494522290137689,
+    "wd": 0.0016586110811777218,
+    "dropout": 0.1084338208327797,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 4,
+    "k1": 32,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 32,
+   "val_bal_acc": 0.20332235124351442,
+   "params": {
+    "lr": 0.006198154400196119,
+    "wd": 0.0008001533926008417,
+    "dropout": 0.2312315933303743,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 16,
+    "D": 4,
+    "k1": 16,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 33,
+   "val_bal_acc": 0.1987520236363165,
+   "params": {
+    "lr": 0.003953371799757863,
+    "wd": 0.00023601047298993645,
+    "dropout": 0.13998493398715098,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 4,
+    "k1": 32,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 23,
+   "val_bal_acc": 0.1942448360511495,
+   "params": {
+    "lr": 0.004394050445253702,
+    "wd": 0.0006165186620900053,
+    "dropout": 0.11809987931429783,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 2,
+    "k1": 32,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 24,
+   "val_bal_acc": 0.1931912742255399,
+   "params": {
+    "lr": 0.006023620706494317,
+    "wd": 0.0013777622358533358,
+    "dropout": 0.1855878846756466,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 2,
+    "k1": 16,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 25,
+   "val_bal_acc": 0.19268449246707126,
+   "params": {
+    "lr": 0.0055104708865082825,
+    "wd": 0.012395099339229203,
+    "dropout": 0.1203776393626463,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 16,
+    "D": 2,
+    "k1": 16,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 20,
+   "val_bal_acc": 0.19167602095949693,
+   "params": {
+    "lr": 0.005079254556119892,
+    "wd": 0.0016995720609536114,
+    "dropout": 0.15827580542283073,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 2,
+    "k1": 16,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 21,
+   "val_bal_acc": 0.18981464339187443,
+   "params": {
+    "lr": 0.002424629392653992,
+    "wd": 0.019772707636161065,
+    "dropout": 0.19086897316537071,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 16,
+    "D": 2,
+    "k1": 16,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 12,
+   "val_bal_acc": 0.1878523131824375,
+   "params": {
+    "lr": 0.006154791240242938,
+    "wd": 0.00017994203765849884,
+    "dropout": 0.11952739161644119,
+    "aug_shift": true,
+    "aug_noise": true,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 2,
+    "k1": 32,
+    "tcn_depth": 2,
+    "tcn_k": 3
+   }
+  },
+  {
+   "trial": 3,
+   "val_bal_acc": 0.18677941354821473,
+   "params": {
+    "lr": 0.0006824078427098838,
+    "wd": 0.01448683388723935,
+    "dropout": 0.10005718740867245,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 16,
+    "D": 2,
+    "k1": 16,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 22,
+   "val_bal_acc": 0.18457276266149408,
+   "params": {
+    "lr": 0.007416625608873973,
+    "wd": 0.001241590239242563,
+    "dropout": 0.2207273268933752,
+    "aug_shift": true,
+    "aug_noise": true,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 2,
+    "k1": 32,
+    "tcn_depth": 2,
+    "tcn_k": 3
+   }
+  },
+  {
+   "trial": 10,
+   "val_bal_acc": 0.1733821082463365,
+   "params": {
+    "lr": 0.0012257906950144026,
+    "wd": 0.00017631317526914245,
+    "dropout": 0.28317120083751024,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 2,
+    "k1": 32,
+    "tcn_depth": 1,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 2,
+   "val_bal_acc": 0.17101470647279654,
+   "params": {
+    "lr": 0.0012520653814999472,
+    "wd": 0.013981961408994055,
+    "dropout": 0.40138168803582197,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 16,
+    "D": 2,
+    "k1": 64,
+    "tcn_depth": 1,
+    "tcn_k": 4
+   }
+  },
+  {
+   "trial": 1,
+   "val_bal_acc": 0.1704123189731493,
+   "params": {
+    "lr": 0.001263559813738167,
+    "wd": 0.013318136687429968,
+    "dropout": 0.24545236945647217,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 1,
+    "k1": 16,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 8,
+   "val_bal_acc": 0.1655089983593866,
+   "params": {
+    "lr": 0.001561315308585794,
+    "wd": 0.0004764704832550187,
+    "dropout": 0.1534728421549915,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 4,
+    "D": 2,
+    "k1": 16,
+    "tcn_depth": 2,
+    "tcn_k": 6
+   }
+  },
+  {
+   "trial": 0,
+   "val_bal_acc": 0.16345303340705813,
+   "params": {
+    "lr": 0.0007447144904083078,
+    "wd": 0.00011961308606153212,
+    "dropout": 0.37483123893935455,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": true,
+    "F1": 4,
+    "D": 4,
+    "k1": 32,
+    "tcn_depth": 1,
+    "tcn_k": 3
+   }
+  }
+ ],
+ "note": "Validation set only. The test set is not in the Phase 2 cache."
+}

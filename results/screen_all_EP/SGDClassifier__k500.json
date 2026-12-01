@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.12274400839332962, "train_bal_acc": 0.1470931544161343, "model": "SGDClassifier", "k": 500, "n_train": 44972, "subsample": false, "seconds": 63.2}

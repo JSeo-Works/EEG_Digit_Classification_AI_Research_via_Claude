@@ -1,0 +1,304 @@
+{
+ "model": "jtnet",
+ "n_trials": 30,
+ "n_distinct": 30,
+ "duplicates": [],
+ "states": {
+  "RUNNING": 0,
+  "COMPLETE": 18,
+  "PRUNED": 12,
+  "FAIL": 0,
+  "WAITING": 0
+ },
+ "ranked": [
+  {
+   "trial": 17,
+   "val_bal_acc": 0.16888348684252943,
+   "params": {
+    "lr": 0.004381896732214576,
+    "wd": 0.006297604610193764,
+    "dropout": 0.2340670320910546,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 8,
+    "down": 2,
+    "jitter_ms": 30
+   }
+  },
+  {
+   "trial": 19,
+   "val_bal_acc": 0.16844833286100536,
+   "params": {
+    "lr": 0.004676374410547111,
+    "wd": 0.0020462546123504732,
+    "dropout": 0.11549783396608462,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 8,
+    "down": 2,
+    "jitter_ms": 30
+   }
+  },
+  {
+   "trial": 0,
+   "val_bal_acc": 0.16683840261276622,
+   "params": {
+    "lr": 0.001263559813738167,
+    "wd": 0.013318136687429968,
+    "dropout": 0.24545236945647217,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 8,
+    "down": 2,
+    "jitter_ms": 30
+   }
+  },
+  {
+   "trial": 24,
+   "val_bal_acc": 0.16674791301390232,
+   "params": {
+    "lr": 0.002846826718584524,
+    "wd": 0.00011300490069566752,
+    "dropout": 0.10629909763220172,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 8,
+    "down": 2,
+    "jitter_ms": 30
+   }
+  },
+  {
+   "trial": 5,
+   "val_bal_acc": 0.16569525254339226,
+   "params": {
+    "lr": 0.009062263471261952,
+    "wd": 0.0249732861040606,
+    "dropout": 0.3307396811264659,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 4,
+    "down": 4,
+    "jitter_ms": 60
+   }
+  },
+  {
+   "trial": 8,
+   "val_bal_acc": 0.16559331812278094,
+   "params": {
+    "lr": 0.003994745694560914,
+    "wd": 0.08031279258119084,
+    "dropout": 0.2567120890796214,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "K": 8,
+    "down": 2,
+    "jitter_ms": 30
+   }
+  },
+  {
+   "trial": 21,
+   "val_bal_acc": 0.1647697914957608,
+   "params": {
+    "lr": 0.008786596805208704,
+    "wd": 0.05426199795482911,
+    "dropout": 0.38817068893142515,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 4,
+    "down": 4,
+    "jitter_ms": 30
+   }
+  },
+  {
+   "trial": 18,
+   "val_bal_acc": 0.1644487220355778,
+   "params": {
+    "lr": 0.007406386385843578,
+    "wd": 0.011992588066428347,
+    "dropout": 0.15255404955513058,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 4,
+    "down": 4,
+    "jitter_ms": 60
+   }
+  },
+  {
+   "trial": 22,
+   "val_bal_acc": 0.16281783328108593,
+   "params": {
+    "lr": 0.002169787946163491,
+    "wd": 0.06646387272159641,
+    "dropout": 0.3535902263966838,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 8,
+    "down": 4,
+    "jitter_ms": 30
+   }
+  },
+  {
+   "trial": 15,
+   "val_bal_acc": 0.16132475596785273,
+   "params": {
+    "lr": 0.0020525734637305577,
+    "wd": 0.005624424915000622,
+    "dropout": 0.4640180381830017,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 4,
+    "down": 4,
+    "jitter_ms": 60
+   }
+  },
+  {
+   "trial": 26,
+   "val_bal_acc": 0.15991301755172532,
+   "params": {
+    "lr": 0.004600582563142462,
+    "wd": 0.0017972084789130288,
+    "dropout": 0.16494435369786686,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 8,
+    "down": 2,
+    "jitter_ms": 30
+   }
+  },
+  {
+   "trial": 1,
+   "val_bal_acc": 0.15958270567771346,
+   "params": {
+    "lr": 0.0007447144904083078,
+    "wd": 0.00011961308606153212,
+    "dropout": 0.37483123893935455,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": true,
+    "K": 4,
+    "down": 4,
+    "jitter_ms": 0
+   }
+  },
+  {
+   "trial": 9,
+   "val_bal_acc": 0.15911558349685512,
+   "params": {
+    "lr": 0.008493802533821794,
+    "wd": 0.003162460308853518,
+    "dropout": 0.5447600319730724,
+    "aug_shift": true,
+    "aug_noise": true,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 16,
+    "down": 2,
+    "jitter_ms": 60
+   }
+  },
+  {
+   "trial": 4,
+   "val_bal_acc": 0.15805271566582177,
+   "params": {
+    "lr": 0.0010244533341910572,
+    "wd": 0.0001569854900969737,
+    "dropout": 0.31406116379869475,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "K": 8,
+    "down": 2,
+    "jitter_ms": 0
+   }
+  },
+  {
+   "trial": 20,
+   "val_bal_acc": 0.1574214349087699,
+   "params": {
+    "lr": 0.003237676747446864,
+    "wd": 0.041747652921870895,
+    "dropout": 0.2357450629184456,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 4,
+    "down": 4,
+    "jitter_ms": 60
+   }
+  },
+  {
+   "trial": 23,
+   "val_bal_acc": 0.15674185060425502,
+   "params": {
+    "lr": 0.0047586314456110395,
+    "wd": 0.04776210713416547,
+    "dropout": 0.5005043203053602,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "K": 4,
+    "down": 4,
+    "jitter_ms": 60
+   }
+  },
+  {
+   "trial": 2,
+   "val_bal_acc": 0.15372484437862463,
+   "params": {
+    "lr": 0.0006824078427098838,
+    "wd": 0.01448683388723935,
+    "dropout": 0.10005718740867245,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "K": 16,
+    "down": 4,
+    "jitter_ms": 30
+   }
+  },
+  {
+   "trial": 3,
+   "val_bal_acc": 0.15339188687015065,
+   "params": {
+    "lr": 0.0012520653814999472,
+    "wd": 0.013981961408994055,
+    "dropout": 0.40138168803582197,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "K": 16,
+    "down": 4,
+    "jitter_ms": 100
+   }
+  }
+ ],
+ "note": "Validation set only. The test set is not in the Phase 2 cache."
+}

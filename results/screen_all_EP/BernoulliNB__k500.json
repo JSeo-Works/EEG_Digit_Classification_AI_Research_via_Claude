@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.1585006658971852, "train_bal_acc": 0.16461127537810633, "model": "BernoulliNB", "k": 500, "n_train": 44972, "subsample": false, "seconds": 0.6}

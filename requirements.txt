@@ -1,0 +1,14 @@
+# Environment, with the versions the results were produced with.
+# PyTorch is not listed here because the CPU wheel comes from a separate index
+# (https://download.pytorch.org/whl/cpu); scripts/bootstrap.sh installs torch==2.15.0.
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+lightgbm==4.7.0
+xgboost==3.4.1
+optuna==5.1.0
+pyriemann==0.12
+PyWavelets==1.10.0
+kymatio==0.3.0
+ewtpy==0.2

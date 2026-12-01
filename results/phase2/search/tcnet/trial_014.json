@@ -1,0 +1,1 @@
+{"trial": 14, "cfg": {"model": "tcnet", "params": {"F1": 16, "D": 2, "F2": 32, "k1": 16, "dropout": 0.23417715788502805, "tcn_depth": 2, "tcn_k": 6, "tcn_dropout": 0.23417715788502805}, "lr": 0.00016414572346140207, "wd": 0.038491061192623695, "aug": {"shift": false, "noise": true, "chdrop": true, "scale": false}, "seed": 0}, "state": "pruned"}

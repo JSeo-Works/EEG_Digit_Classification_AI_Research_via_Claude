@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.1143583330260246, "train_bal_acc": 0.36285840012677245, "model": "KNeighborsClassifier", "k": 50, "n_train": 44972, "subsample": false, "seconds": 6.1}

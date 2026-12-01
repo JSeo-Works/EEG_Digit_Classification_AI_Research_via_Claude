@@ -1,0 +1,49 @@
+{
+ "device": "MW",
+ "n_digit_events": 54916,
+ "n_channels": 1,
+ "n_samples": 880,
+ "duplicates": {
+  "duplicate_trials": 0,
+  "duplicate_channel_signals_across_events": 0,
+  "flat_channel_signals": 0
+ },
+ "grand_average": {
+  "FP1": {
+   "peak_abs_uv_first_600ms": 7.261300563812256,
+   "peak_latency_ms": 412.109375,
+   "sem_uv_median": 0.28973964023137677,
+   "split_half_r": 0.9174696577964468
+  }
+ },
+ "quality": {
+  "peak_to_peak_uv_percentiles": {
+   "1": 102.73554992675781,
+   "25": 140.108642578125,
+   "50": 178.0420684814453,
+   "75": 310.9288330078125,
+   "99": 1720.4908447265625,
+   "99.9": 2717.275634765625
+  },
+  "events_with_any_channel_ptp_over_500uv": 7752,
+  "events_with_any_channel_ptp_over_1000uv": 2373,
+  "dc_offset_uv_percentiles": {
+   "1": 9.422783851623535,
+   "25": 33.04545593261719,
+   "50": 34.373863220214844,
+   "75": 35.71392059326172,
+   "99": 59.38710403442383,
+   "99.9": 90.27442169189453
+  },
+  "non_finite_values": 0
+ },
+ "scale_drift": {
+  "segments": 20,
+  "max_min_ratio_of_median_variance_by_channel": {
+   "FP1": 1.2730207443237305
+  },
+  "late30_vs_early70_variance_ratio_by_channel": {
+   "FP1": 0.954839825630188
+  }
+ }
+}

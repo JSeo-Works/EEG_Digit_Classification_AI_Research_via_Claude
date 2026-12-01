@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.18039127955824186, "train_bal_acc": 0.19459891882590435, "model": "CalibratedClassifierCV", "k": 200, "n_train": 44972, "subsample": false, "seconds": 535.2}

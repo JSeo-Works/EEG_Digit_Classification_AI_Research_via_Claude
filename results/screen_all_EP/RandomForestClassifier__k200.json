@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.14177242107074253, "train_bal_acc": 1.0, "model": "RandomForestClassifier", "k": 200, "n_train": 44972, "subsample": false, "seconds": 70.7}

@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.14179089635591813, "train_bal_acc": 0.73693920765756, "model": "GradientBoostingClassifier", "k": 500, "n_train": 10000, "subsample": true, "seconds": 1522.3}

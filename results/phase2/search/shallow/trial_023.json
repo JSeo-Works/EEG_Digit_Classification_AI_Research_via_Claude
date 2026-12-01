@@ -1,0 +1,1 @@
+{"trial": 23, "cfg": {"model": "shallow", "params": {"n_filters": 40, "k_time": 13, "pool": 35, "dropout": 0.33467120433184844}, "lr": 0.0013147378626676425, "wd": 0.013739843325321601, "aug": {"shift": true, "noise": false, "chdrop": true, "scale": false}, "seed": 0}, "state": "pruned"}

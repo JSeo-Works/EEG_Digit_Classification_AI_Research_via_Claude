@@ -1,0 +1,150 @@
+{
+ "device": "EP",
+ "n_train": 44972,
+ "n_val": 9069,
+ "note": "Development region (training + validation) only. The test set was not used.",
+ "clean_chronological": 0.15401822091555506,
+ "C_global_fitting": {
+  "leaky_selection_and_scaling_on_all_trials": 0.15722106008167464,
+  "clean": 0.15401822091555506
+ },
+ "B_random_event_split": {
+  "leaky_mean": 0.15281766700131447,
+  "leaky_sd": 0.002643470598200843,
+  "leaky_runs": [
+   0.15601111187257938,
+   0.1510079397310065,
+   0.1509752523629337,
+   0.1560442465666148,
+   0.15004978447343803
+  ],
+  "clean": 0.15401822091555506
+ },
+ "B_plus_C": {
+  "leaky_mean": 0.15414676853966702,
+  "leaky_sd": 0.0034764234784097703,
+  "leaky_runs": [
+   0.1594221869348587,
+   0.14906961667416505,
+   0.15305070562449852,
+   0.15621055335499007,
+   0.15298078010982274
+  ],
+  "clean": 0.15401822091555506
+ },
+ "A_row_level_split": {
+  "n_events_used": 20000,
+  "features": "31-point waveform of one channel",
+  "models": {
+   "LDA": {
+    "leaky_random_rows": 0.12064550166961188,
+    "clean_split_by_trial": 0.10704230585172389
+   },
+   "kNN (k=1)": {
+    "leaky_random_rows": 0.48630018885966864,
+    "clean_split_by_trial": 0.10184409962660952
+   },
+   "Random forest": {
+    "leaky_random_rows": 0.2395391298743048,
+    "clean_split_by_trial": 0.10371208687316882
+   }
+  }
+ },
+ "D_label_based_cleaning": {
+  "4 channels (T7, P7, P8, T8)": {
+   "no_cleaning": 0.1373084371501129,
+   "by_threshold": [
+    {
+     "threshold_r": 0.0,
+     "leaky": 0.17252299604432753,
+     "kept_fraction": 0.6820562165763032,
+     "kept_val_trials": 6162,
+     "clean_train_only_filter": 0.13155861249155013
+    },
+    {
+     "threshold_r": 0.05,
+     "leaky": 0.18497904751434474,
+     "kept_fraction": 0.5847412150034234,
+     "kept_val_trials": 5256,
+     "clean_train_only_filter": 0.12952668848408522
+    },
+    {
+     "threshold_r": 0.1,
+     "leaky": 0.19481211846764174,
+     "kept_fraction": 0.48239299790899504,
+     "kept_val_trials": 4346,
+     "clean_train_only_filter": 0.12785565336769028
+    },
+    {
+     "threshold_r": 0.2,
+     "leaky": 0.22599167729828698,
+     "kept_fraction": 0.2828408060546622,
+     "kept_val_trials": 2578,
+     "clean_train_only_filter": 0.12093486878920959
+    },
+    {
+     "threshold_r": 0.3,
+     "leaky": 0.27969683776710985,
+     "kept_fraction": 0.1304565052460169,
+     "kept_val_trials": 1211,
+     "clean_train_only_filter": 0.11623547684141218
+    },
+    {
+     "threshold_r": 0.4,
+     "leaky": 0.32006704109275924,
+     "kept_fraction": 0.04317092577857553,
+     "kept_val_trials": 404,
+     "clean_train_only_filter": 0.11857957714325029
+    }
+   ]
+  },
+  "all channels": {
+   "no_cleaning": 0.16418887513357824,
+   "by_threshold": [
+    {
+     "threshold_r": 0.0,
+     "leaky": 0.17675767950726645,
+     "kept_fraction": 0.8089598638071094,
+     "kept_val_trials": 7382,
+     "clean_train_only_filter": 0.16087776255643108
+    },
+    {
+     "threshold_r": 0.05,
+     "leaky": 0.18023477207450705,
+     "kept_fraction": 0.7239688384744916,
+     "kept_val_trials": 6579,
+     "clean_train_only_filter": 0.15682112516308006
+    },
+    {
+     "threshold_r": 0.1,
+     "leaky": 0.18845941647676126,
+     "kept_fraction": 0.6255620732406876,
+     "kept_val_trials": 5668,
+     "clean_train_only_filter": 0.1561526831507017
+    },
+    {
+     "threshold_r": 0.2,
+     "leaky": 0.20261439192063418,
+     "kept_fraction": 0.40968893987898075,
+     "kept_val_trials": 3701,
+     "clean_train_only_filter": 0.14861116132864935
+    },
+    {
+     "threshold_r": 0.3,
+     "leaky": 0.23177331747451543,
+     "kept_fraction": 0.21380063285283396,
+     "kept_val_trials": 1968,
+     "clean_train_only_filter": 0.14594160429087205
+    },
+    {
+     "threshold_r": 0.4,
+     "leaky": 0.24382738597740353,
+     "kept_fraction": 0.07601635795044503,
+     "kept_val_trials": 667,
+     "clean_train_only_filter": 0.12865437582746464
+    }
+   ]
+  }
+ },
+ "seconds": 495
+}

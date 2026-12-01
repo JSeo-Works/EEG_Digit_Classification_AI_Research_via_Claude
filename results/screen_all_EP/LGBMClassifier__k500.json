@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.1575696505730281, "train_bal_acc": 0.8760561886891509, "model": "LGBMClassifier", "k": 500, "n_train": 44972, "subsample": false, "seconds": 128.6}

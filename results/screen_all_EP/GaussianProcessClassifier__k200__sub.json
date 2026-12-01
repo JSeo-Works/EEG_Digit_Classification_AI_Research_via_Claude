@@ -1,0 +1,1 @@
+{"status": "crashed", "model": "GaussianProcessClassifier", "k": 200, "subsample": true, "note": "process killed by the kernel for lack of memory (about 9 GB on the 10,000-trial subsample)"}

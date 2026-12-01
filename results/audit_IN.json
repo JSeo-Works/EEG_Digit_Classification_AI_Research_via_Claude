@@ -1,0 +1,81 @@
+{
+ "device": "IN",
+ "n_digit_events": 11650,
+ "n_channels": 5,
+ "n_samples": 248,
+ "duplicates": {
+  "duplicate_trials": 0,
+  "duplicate_channel_signals_across_events": 0,
+  "flat_channel_signals": 0
+ },
+ "grand_average": {
+  "AF3": {
+   "peak_abs_uv_first_600ms": 9.750166893005371,
+   "peak_latency_ms": 460.9375,
+   "sem_uv_median": 0.24840354374902746,
+   "split_half_r": 0.9760246508735408
+  },
+  "AF4": {
+   "peak_abs_uv_first_600ms": 9.635906219482422,
+   "peak_latency_ms": 468.75,
+   "sem_uv_median": 0.25231476432702765,
+   "split_half_r": 0.9825220838960795
+  },
+  "T7": {
+   "peak_abs_uv_first_600ms": 2.05175518989563,
+   "peak_latency_ms": 453.125,
+   "sem_uv_median": 0.23758642758383786,
+   "split_half_r": 0.7074334684611316
+  },
+  "T8": {
+   "peak_abs_uv_first_600ms": 4.299593448638916,
+   "peak_latency_ms": 453.125,
+   "sem_uv_median": 0.22978801048384276,
+   "split_half_r": 0.8988942324506166
+  },
+  "PZ": {
+   "peak_abs_uv_first_600ms": 7.222328186035156,
+   "peak_latency_ms": 523.4375,
+   "sem_uv_median": 0.19605769687947583,
+   "split_half_r": 0.9842748696205939
+  }
+ },
+ "quality": {
+  "peak_to_peak_uv_percentiles": {
+   "1": 43.159637451171875,
+   "25": 62.752357482910156,
+   "50": 76.22377014160156,
+   "75": 95.36249542236328,
+   "99": 407.1570739746094,
+   "99.9": 1891.909423828125
+  },
+  "events_with_any_channel_ptp_over_500uv": 148,
+  "events_with_any_channel_ptp_over_1000uv": 57,
+  "dc_offset_uv_percentiles": {
+   "1": 4140.544921875,
+   "25": 4270.5478515625,
+   "50": 4284.7236328125,
+   "75": 4293.7783203125,
+   "99": 4348.0048828125,
+   "99.9": 4443.95458984375
+  },
+  "non_finite_values": 0
+ },
+ "scale_drift": {
+  "segments": 20,
+  "max_min_ratio_of_median_variance_by_channel": {
+   "AF3": 1.394470453262329,
+   "AF4": 1.6577157974243164,
+   "T7": 1.8640352487564087,
+   "T8": 1.6134034395217896,
+   "PZ": 2.014312267303467
+  },
+  "late30_vs_early70_variance_ratio_by_channel": {
+   "AF3": 0.9775693416595459,
+   "AF4": 0.7918897271156311,
+   "T7": 0.854076623916626,
+   "T8": 0.9128173589706421,
+   "PZ": 0.8661057949066162
+  }
+ }
+}

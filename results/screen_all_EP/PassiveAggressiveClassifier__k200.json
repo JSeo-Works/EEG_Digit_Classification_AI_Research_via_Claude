@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.11555808682513333, "train_bal_acc": 0.11818011775689634, "model": "PassiveAggressiveClassifier", "k": 200, "n_train": 44972, "subsample": false, "seconds": 3.8}

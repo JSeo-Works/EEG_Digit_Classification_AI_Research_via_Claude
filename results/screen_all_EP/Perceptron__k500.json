@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.1225754312517087, "train_bal_acc": 0.1323378647414007, "model": "Perceptron", "k": 500, "n_train": 44972, "subsample": false, "seconds": 4.3}

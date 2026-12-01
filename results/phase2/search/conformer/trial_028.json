@@ -1,0 +1,1 @@
+{"trial": 28, "cfg": {"model": "conformer", "params": {"emb": 24, "depth": 1, "heads": 4, "k_time": 25, "dropout": 0.19057917486895545}, "lr": 0.0006459789174913759, "wd": 0.00032134868191777675, "aug": {"shift": false, "noise": true, "chdrop": true, "scale": false}, "seed": 0}, "state": "pruned"}

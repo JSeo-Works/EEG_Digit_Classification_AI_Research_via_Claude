@@ -1,0 +1,58 @@
+{
+ "device": "EP",
+ "n_events": 64845,
+ "n_features": 5223,
+ "group_sizes": {
+  "band": 210,
+  "specshape": 84,
+  "psd5": 126,
+  "psd2": 308,
+  "noise": 14,
+  "asym": 504,
+  "time": 84,
+  "hjorth": 42,
+  "nonlin": 112,
+  "erp": 112,
+  "erpfine": 434,
+  "dwt": 252,
+  "corr": 91,
+  "subwin": 182,
+  "conn": 910,
+  "ar": 84,
+  "pac": 28,
+  "ersp": 280,
+  "env": 140,
+  "region": 55,
+  "aperiodic": 28,
+  "gfp": 3,
+  "wst": 182,
+  "ewt": 70,
+  "artifact": 28,
+  "ts": 105,
+  "fbts": 525,
+  "csp": 20,
+  "xdawn": 210
+ },
+ "control_groups": [
+  "artifact"
+ ],
+ "train_fitted_groups": [
+  "ts",
+  "fbts"
+ ],
+ "train_label_fitted_groups": [
+  "csp",
+  "xdawn"
+ ],
+ "low_reliability_prefixes": [
+  "nonlin_dfa",
+  "nonlin_hurst",
+  "pac_"
+ ],
+ "undefined_values_set_to_zero": 138,
+ "groups_with_undefined_values": [
+  "time"
+ ],
+ "notes": [],
+ "seconds": 1158
+}

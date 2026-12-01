@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.16372358014644472, "train_bal_acc": 0.16673391798850978, "model": "LinearSVC", "k": 50, "n_train": 44972, "subsample": false, "seconds": 20.8}

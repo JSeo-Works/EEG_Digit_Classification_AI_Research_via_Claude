@@ -1,0 +1,8 @@
+data/raw/
+data/processed/
+data/features/
+data/cache/
+data/free/
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,1 @@
+{"trial": 20, "cfg": {"model": "eegnet", "params": {"F1": 16, "D": 2, "F2": 32, "k1": 16, "dropout": 0.19695911340677574}, "lr": 0.00019388638061711936, "wd": 0.002290343652745274, "aug": {"shift": false, "noise": true, "chdrop": true, "scale": false}, "seed": 0}, "state": "pruned"}

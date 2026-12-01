@@ -1,0 +1,73 @@
+{
+ "device": "MU",
+ "n_digit_events": 29245,
+ "n_channels": 4,
+ "n_samples": 440,
+ "duplicates": {
+  "duplicate_trials": 0,
+  "duplicate_channel_signals_across_events": 0,
+  "flat_channel_signals": 0
+ },
+ "grand_average": {
+  "TP9": {
+   "peak_abs_uv_first_600ms": 7.995260715484619,
+   "peak_latency_ms": 540.9090909090909,
+   "sem_uv_median": 0.08383842288022864,
+   "split_half_r": 0.9977484380395595
+  },
+  "FP1": {
+   "peak_abs_uv_first_600ms": 8.317824363708496,
+   "peak_latency_ms": 540.9090909090909,
+   "sem_uv_median": 0.04140853146334959,
+   "split_half_r": 0.9992442631221008
+  },
+  "FP2": {
+   "peak_abs_uv_first_600ms": 8.140950202941895,
+   "peak_latency_ms": 386.3636363636364,
+   "sem_uv_median": 0.04748959349091328,
+   "split_half_r": 0.9990858217098545
+  },
+  "TP10": {
+   "peak_abs_uv_first_600ms": 7.310556888580322,
+   "peak_latency_ms": 386.3636363636364,
+   "sem_uv_median": 0.07821985289851852,
+   "split_half_r": 0.9985235321872971
+  }
+ },
+ "quality": {
+  "peak_to_peak_uv_percentiles": {
+   "1": 20.65157127380371,
+   "25": 31.787282943725586,
+   "50": 39.281009674072266,
+   "75": 49.3895378112793,
+   "99": 148.8144989013672,
+   "99.9": 597.0913696289062
+  },
+  "events_with_any_channel_ptp_over_500uv": 95,
+  "events_with_any_channel_ptp_over_1000uv": 25,
+  "dc_offset_uv_percentiles": {
+   "1": 491.3021545410156,
+   "25": 505.1727294921875,
+   "50": 509.34771728515625,
+   "75": 513.7954711914062,
+   "99": 525.1113891601562,
+   "99.9": 554.6046142578125
+  },
+  "non_finite_values": 0
+ },
+ "scale_drift": {
+  "segments": 20,
+  "max_min_ratio_of_median_variance_by_channel": {
+   "TP9": 1.1793160438537598,
+   "FP1": 1.1644055843353271,
+   "FP2": 1.191610336303711,
+   "TP10": 1.1947472095489502
+  },
+  "late30_vs_early70_variance_ratio_by_channel": {
+   "TP9": 0.9735125303268433,
+   "FP1": 0.9996193051338196,
+   "FP2": 0.9873361587524414,
+   "TP10": 0.9606016278266907
+  }
+ }
+}

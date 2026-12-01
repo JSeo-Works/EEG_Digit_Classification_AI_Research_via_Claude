@@ -1,0 +1,1 @@
+{"trial": 28, "cfg": {"model": "jtnet", "params": {"K": 8, "down": 2, "jitter_ms": 30, "dropout": 0.16502877898657037}, "lr": 0.000524189219080839, "wd": 0.03862776222777824, "aug": {"shift": true, "noise": false, "chdrop": false, "scale": false}, "seed": 0}, "state": "pruned"}

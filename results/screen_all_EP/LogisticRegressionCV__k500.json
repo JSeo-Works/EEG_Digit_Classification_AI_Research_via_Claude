@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.18366612391338946, "train_bal_acc": 0.21498737442621585, "model": "LogisticRegressionCV", "k": 500, "n_train": 44972, "subsample": false, "seconds": 174.4}

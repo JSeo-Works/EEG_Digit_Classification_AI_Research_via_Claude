@@ -1,0 +1,334 @@
+{
+ "model": "eegnet",
+ "n_trials": 30,
+ "states": {
+  "RUNNING": 0,
+  "COMPLETE": 20,
+  "PRUNED": 10,
+  "FAIL": 0,
+  "WAITING": 0
+ },
+ "ranked": [
+  {
+   "trial": 17,
+   "val_bal_acc": 0.19974272600787685,
+   "params": {
+    "lr": 0.0017576938195187988,
+    "wd": 0.0002648227127644624,
+    "dropout": 0.19486941327451768,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 8,
+    "D": 4,
+    "k1": 64
+   }
+  },
+  {
+   "trial": 3,
+   "val_bal_acc": 0.19033013760142975,
+   "params": {
+    "lr": 0.0006824078427098838,
+    "wd": 0.01448683388723935,
+    "dropout": 0.10005718740867245,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 16,
+    "D": 2,
+    "k1": 16
+   }
+  },
+  {
+   "trial": 26,
+   "val_bal_acc": 0.18831744602937536,
+   "params": {
+    "lr": 0.0010201496190768542,
+    "wd": 0.003404366920054139,
+    "dropout": 0.10857533696102717,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 8,
+    "D": 4,
+    "k1": 64
+   }
+  },
+  {
+   "trial": 25,
+   "val_bal_acc": 0.18657650941228626,
+   "params": {
+    "lr": 0.0020958522715879297,
+    "wd": 0.0005437760807098371,
+    "dropout": 0.25301703874309284,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 8,
+    "D": 4,
+    "k1": 64
+   }
+  },
+  {
+   "trial": 27,
+   "val_bal_acc": 0.18645082629781895,
+   "params": {
+    "lr": 0.002626419422888285,
+    "wd": 0.003647996597569094,
+    "dropout": 0.35458619094410265,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 8,
+    "D": 4,
+    "k1": 64
+   }
+  },
+  {
+   "trial": 15,
+   "val_bal_acc": 0.1862054642459503,
+   "params": {
+    "lr": 0.005652794481480768,
+    "wd": 0.0014102361509286758,
+    "dropout": 0.41493273933199526,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 8,
+    "D": 4,
+    "k1": 64
+   }
+  },
+  {
+   "trial": 24,
+   "val_bal_acc": 0.18599508048841523,
+   "params": {
+    "lr": 0.0029621903411908694,
+    "wd": 0.00015249379141089186,
+    "dropout": 0.3042201362354351,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 8,
+    "D": 4,
+    "k1": 64
+   }
+  },
+  {
+   "trial": 18,
+   "val_bal_acc": 0.18575275090469445,
+   "params": {
+    "lr": 0.0014127172723753317,
+    "wd": 0.08801672435440142,
+    "dropout": 0.4508598577118341,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 16,
+    "D": 2,
+    "k1": 16
+   }
+  },
+  {
+   "trial": 28,
+   "val_bal_acc": 0.18535853643972522,
+   "params": {
+    "lr": 0.0006454880950268057,
+    "wd": 0.0001246669047100767,
+    "dropout": 0.1675494972558294,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 8,
+    "D": 4,
+    "k1": 64
+   }
+  },
+  {
+   "trial": 16,
+   "val_bal_acc": 0.18449243435421872,
+   "params": {
+    "lr": 0.0005884003375644694,
+    "wd": 0.0004341546534248708,
+    "dropout": 0.12280095077075132,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 16,
+    "D": 2,
+    "k1": 16
+   }
+  },
+  {
+   "trial": 5,
+   "val_bal_acc": 0.18286733289156104,
+   "params": {
+    "lr": 0.0010244533341910572,
+    "wd": 0.0001569854900969737,
+    "dropout": 0.31406116379869475,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 8,
+    "D": 4,
+    "k1": 64
+   }
+  },
+  {
+   "trial": 6,
+   "val_bal_acc": 0.18174139467202305,
+   "params": {
+    "lr": 0.000650189321869052,
+    "wd": 0.002551647899337835,
+    "dropout": 0.23461778912553063,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 4,
+    "k1": 16
+   }
+  },
+  {
+   "trial": 7,
+   "val_bal_acc": 0.17915235191364726,
+   "params": {
+    "lr": 0.003994745694560914,
+    "wd": 0.08031279258119084,
+    "dropout": 0.2567120890796214,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 1,
+    "k1": 16
+   }
+  },
+  {
+   "trial": 14,
+   "val_bal_acc": 0.1784132579557276,
+   "params": {
+    "lr": 0.002183554273470843,
+    "wd": 0.002110588239681511,
+    "dropout": 0.2068628236241078,
+    "aug_shift": false,
+    "aug_noise": true,
+    "aug_chdrop": true,
+    "aug_scale": false,
+    "F1": 4,
+    "D": 2,
+    "k1": 16
+   }
+  },
+  {
+   "trial": 0,
+   "val_bal_acc": 0.17670004906926146,
+   "params": {
+    "lr": 0.0012520653814999472,
+    "wd": 0.013981961408994055,
+    "dropout": 0.40138168803582197,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 16,
+    "D": 2,
+    "k1": 64
+   }
+  },
+  {
+   "trial": 4,
+   "val_bal_acc": 0.1752668113345965,
+   "params": {
+    "lr": 0.0003690202200937301,
+    "wd": 0.012006426178129779,
+    "dropout": 0.3202268588353697,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 8,
+    "D": 4,
+    "k1": 16
+   }
+  },
+  {
+   "trial": 8,
+   "val_bal_acc": 0.17503036577521397,
+   "params": {
+    "lr": 0.009062263471261952,
+    "wd": 0.0249732861040606,
+    "dropout": 0.3307396811264659,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 4,
+    "D": 2,
+    "k1": 32
+   }
+  },
+  {
+   "trial": 2,
+   "val_bal_acc": 0.17436263953759623,
+   "params": {
+    "lr": 0.0007447144904083078,
+    "wd": 0.00011961308606153212,
+    "dropout": 0.37483123893935455,
+    "aug_shift": false,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": true,
+    "F1": 4,
+    "D": 4,
+    "k1": 32
+   }
+  },
+  {
+   "trial": 11,
+   "val_bal_acc": 0.17274000791808547,
+   "params": {
+    "lr": 0.0039858110080479405,
+    "wd": 0.006389271811451123,
+    "dropout": 0.4824799302258408,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": true,
+    "aug_scale": true,
+    "F1": 16,
+    "D": 1,
+    "k1": 32
+   }
+  },
+  {
+   "trial": 1,
+   "val_bal_acc": 0.1612141232139564,
+   "params": {
+    "lr": 0.001263559813738167,
+    "wd": 0.013318136687429968,
+    "dropout": 0.24545236945647217,
+    "aug_shift": true,
+    "aug_noise": false,
+    "aug_chdrop": false,
+    "aug_scale": false,
+    "F1": 8,
+    "D": 1,
+    "k1": 16
+   }
+  }
+ ],
+ "note": "Validation set only. The test set is not in the Phase 2 cache."
+}

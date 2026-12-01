@@ -1,0 +1,1 @@
+{"status": "ok", "val_bal_acc": 0.1469426032529752, "train_bal_acc": 0.15334241732336357, "model": "AdaBoostClassifier", "k": 50, "n_train": 44972, "subsample": false, "seconds": 33.1}
